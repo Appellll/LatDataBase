@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "876134228300",
+    "project_id": "latiantest-8cc1a6c9",
+    "storage_bucket": "latiantest-8cc1a6c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876134228300:android:7681cbf4b8525b84ff2fe9",
+        "android_client_info": {
+          "package_name": "com.kemoneyan.aplikasikemoneyan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuDCb0FfpsPeM9mqM0LhtddlUOqJcfgII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876134228300:android:278be866227d0209ff2fe9",
+        "android_client_info": {
+          "package_name": "com.kemoneyan.latdatabase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuDCb0FfpsPeM9mqM0LhtddlUOqJcfgII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
